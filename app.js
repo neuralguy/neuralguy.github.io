@@ -1,4 +1,6 @@
 const gallery = document.querySelector('#gallery');
+const pagination = document.querySelector('.pagination');
+const pageSize = 9;
 const search = document.querySelector('#search');
 const filters = document.querySelector('.filters');
 const empty = document.querySelector('.empty');
@@ -30,37 +32,34 @@ function normalize(text) {
 
 const inventory = projects.map(item => normalize([item.name, item.summary, ...item.tags, item.stack, item.task, item.solution].join(' ')));
 
-function cover(item) {
-  return `<span class="art ${item.art}"><img src="assets/${item.art}.webp" alt="" loading="lazy"></span>`;
+function screenPath(id, index = 0) {
+  return `assets/screens/${id}/${index + 1}.webp`;
 }
 
 function tags(item) {
   return item.tags.map(tag => `<span>${tag}</span>`).join('');
 }
 
-function render() {
+function render(page = 1) {
   const terms = normalize(search.value).split(' ');
   const matches = projects.filter((item, index) => (active === 'Все' || item.tags.includes(active)) && terms.every(term => inventory[index].includes(term)));
-  const split = active === 'Все' && !search.value.trim() ? 6 : 3;
-  const cards = matches.slice(0, split).map(item => `
+  const pages = Math.ceil(matches.length / pageSize);
+  const start = (page - 1) * pageSize;
+  gallery.innerHTML = matches.slice(start, start + pageSize).map(item => `
     <button class="card" type="button" data-id="${item.id}" aria-haspopup="dialog">
-      ${cover(item)}
-      <span class="card-icon">${arrow}</span>
-      <span class="tags">${tags(item)}</span>
+      <span class="art ${item.art}"><img src="${screenPath(item.id)}" alt="" loading="lazy"></span>
+      <span class="card-meta"><span class="tags">${tags(item)}</span><span class="card-icon">${arrow}</span></span>
       <strong>${item.name}</strong>
       <span class="summary">${item.summary}</span>
-    </button>`);
-  const rows = matches.slice(split).map(item => `
-    <button class="row" type="button" data-id="${item.id}" aria-haspopup="dialog">
-      ${cover(item)}
-      <span class="description"><strong>${item.name}</strong><span class="summary">${item.summary}</span></span>
-      <span class="tags">${tags(item)}</span>
-      ${arrow}
-    </button>`);
-  gallery.innerHTML = `<div class="cards">${cards.join('')}</div>${rows.length ? `<div class="rows">${rows.join('')}</div>` : ''}`;
+    </button>`).join('');
+  pagination.hidden = pages < 2;
+  pagination.innerHTML = pages < 2 ? '' : Array.from({length: pages}, (_, index) => {
+    const number = index + 1;
+    return `<button type="button" data-page="${number}" aria-label="Страница ${number}"${number === page ? ' aria-current="page"' : ''}>${number}</button>`;
+  }).join('');
   empty.hidden = matches.length > 0;
   document.querySelector('#total').textContent = matches.length;
-  statusText.textContent = `Найдено проектов: ${matches.length}`;
+  statusText.textContent = `Найдено проектов: ${matches.length}` + (pages > 1 ? `. Страница ${page} из ${pages}` : '');
   for (const button of filters.children) button.setAttribute('aria-pressed', button.textContent === active);
 }
 
@@ -77,7 +76,7 @@ function loadScreens() {
 function updateScreen(container) {
   const shot = shots[shotIndex];
   const image = container.querySelector('img');
-  image.src = `assets/screens/${project.id}/${shotIndex + 1}.webp`;
+  image.src = screenPath(project.id, shotIndex);
   image.alt = shot.alt;
   container.querySelector('.screen-caption span').textContent = shot.alt;
   container.querySelector('.screen-caption small').textContent = shot.kind === 'chat'
@@ -141,7 +140,7 @@ function showProject(item) {
   shotIndex = 0;
   preview = null;
   modal.classList.remove('has-screens');
-  detail.innerHTML = `${cover(item)}<div class="tags">${tags(item)}</div>
+  detail.innerHTML = `<span class="art ${item.art}"><img src="assets/${item.art}.webp" alt="" loading="lazy"></span><div class="tags">${tags(item)}</div>
     <h2 id="project-name">${item.name}</h2>
     <h3>Задача</h3><p>${item.task}</p>
     <h3>Решение</h3><p>${item.solution}</p>
@@ -239,7 +238,14 @@ filters.addEventListener('click', event => {
   active = button.textContent;
   render();
 });
-search.addEventListener('input', render);
+search.addEventListener('input', () => render());
+pagination.addEventListener('click', event => {
+  const button = event.target.closest('[data-page]');
+  if (!button || button.hasAttribute('aria-current')) return;
+  render(Number(button.dataset.page));
+  gallery.firstElementChild.focus({preventScroll: true});
+  document.querySelector('#projects').scrollIntoView({behavior: 'instant'});
+});
 empty.querySelector('button').addEventListener('click', () => {
   active = 'Все';
   search.value = '';
@@ -275,5 +281,6 @@ for (const dialog of [modal, viewer]) {
 }
 window.addEventListener('popstate', followLink);
 window.addEventListener('hashchange', followLink);
-render();
+const linkedIndex = projects.findIndex(item => location.hash === `#work-${item.id}`);
+render(linkedIndex < 0 ? 1 : Math.floor(linkedIndex / pageSize) + 1);
 followLink();
