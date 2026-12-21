@@ -76,10 +76,28 @@
     </section>
   </main>
   <footer class="wrap"><span>© Евгений · neuralguy</span><a href="https://github.com/neuralguy" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a><a class="up" href="#top">Наверх<svg><use href="#down"/></svg></a></footer>
-  <dialog aria-labelledby="project-name">
-    <form method="dialog"><button aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button></form>
+  <dialog id="project" aria-labelledby="project-name">
+    <div class="close-bar"><button class="dialog-close" type="button" aria-label="Закрыть проект" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
     <div class="detail"></div>
     <a class="pill purple" id="discuss" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить похожий проект<svg><use href="#out"/></svg></a>
+  </dialog>
+  <dialog id="screen-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-layout">
+      <div class="viewer-toolbar">
+        <h2 id="viewer-title">Просмотр снимка</h2>
+        <button class="screen-button viewer-zoom" type="button" aria-pressed="false" aria-controls="screen-viewport">Увеличить</button>
+        <button class="screen-button viewer-close" type="button" aria-label="Закрыть снимок" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+      </div>
+      <div class="screen-viewport" id="screen-viewport" tabindex="0" role="region" aria-label="Область снимка"><img draggable="false" alt=""></div>
+      <div class="screen-meta">
+        <div class="screen-caption" role="status"><span></span><small></small></div>
+        <div class="screen-controls" role="group" aria-label="Переключение снимков">
+          <button class="screen-button" type="button" data-step="-1" aria-label="Предыдущий снимок">‹</button>
+          <span class="screen-count" role="status"></span>
+          <button class="screen-button" type="button" data-step="1" aria-label="Следующий снимок">›</button>
+        </div>
+      </div>
+    </div>
   </dialog>
 </body>
 </html>
