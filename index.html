@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Евгений — Telegram-боты, Mini Apps и автоматизация | neuralguy</title>
+  <meta name="description" content="Портфолио Евгения, Python-разработчика. Примеры Telegram-ботов, Mini Apps, ИИ-сервисов и автоматизации для бизнеса. Смотрите проекты и пишите в Telegram.">
+  <meta name="theme-color" content="#f8f8fb">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neuralguy.github.io/">
+  <meta property="og:title" content="Евгений · Боты и автоматизация для бизнеса">
+  <meta property="og:description" content="Портфолио Python-разработчика: от ботов для доставки до ИИ-студии внутри Telegram.">
+  <meta property="og:image" content="https://neuralguy.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://neuralguy.github.io/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.85 3.8c.74.29.56 1.49.41 2.45l-2.87 13.42c-.22 1.09-.82 1.54-1.82.96l-5.69-4.17-2.74 2.65c-.35.33-.58.57-1.13.57l.42-5.79L19 4.99c.44-.42-.11-.59-.69-.23L5.25 12.99.97 11.63c-.99-.31-1.06-1 .21-1.5l19.3-7.45c.87-.32 1.51-.1 1.37 1.12Z" transform="translate(1 1) scale(.96)"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0c2 11.5 4.5 14 16 16-11.5 2-14 4.5-16 16C14 20.5 11.5 18 0 16 11.5 14 14 11.5 16 0"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">neuralguy</a>
+    <nav aria-label="Меню"><a href="#projects">Проекты</a><a href="#contact">Контакты</a></nav>
+    <a class="pill dark header-link" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Написать<span> в Telegram</span></a>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="main-title">
+      <div class="intro">
+        <p class="eyebrow"><i></i>Евгений <span>/</span> Python-разработчик</p>
+        <h1 id="main-title">Telegram-боты<br>и <em>автоматизация</em><br>для бизнеса</h1>
+        <p class="lead">Создаю ботов, Mini Apps и ИИ-сервисы, которые принимают заказы, отвечают клиентам и&nbsp;готовят документы.</p>
+        <div class="actions">
+          <a class="pill purple" href="#projects">Мои проекты<svg><use href="#down"/></svg></a>
+          <a class="text-link" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить задачу<svg><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="floor"></div>
+        <img class="bot" src="assets/robot.webp" fetchpriority="high" width="1250" height="1250" alt="">
+        <img class="plane token" src="assets/plane.webp" width="320" height="320" alt="">
+        <img class="chat token" src="assets/chat.webp" width="320" height="320" alt="">
+        <img class="code token" src="assets/code.webp" width="320" height="320" alt="">
+        <svg viewBox="0 0 32 32" class="spark s1"><use href="#spark"/></svg><svg viewBox="0 0 32 32" class="spark s2"><use href="#spark"/></svg><svg viewBox="0 0 32 32" class="spark s3"><use href="#spark"/></svg>
+      </div>
+    </section>
+    <section id="projects" class="wrap projects" aria-labelledby="heading">
+      <div class="section-head">
+        <h2 id="heading">Мои проекты <sup id="total"></sup></h2>
+        <label class="search"><svg><use href="#lens"/></svg><input type="search" id="search" placeholder="Поиск по проектам" aria-label="Поиск по проектам" autocomplete="off"></label>
+      </div>
+      <div class="filters" role="group" aria-label="Категории проектов"></div>
+      <noscript>Для просмотра каталога включите JavaScript. Примеры работ можно также запросить в Telegram: @neuralguy.</noscript>
+      <p class="sr" id="status" role="status"></p>
+      <div id="gallery"></div>
+      <div class="empty" hidden><h3>Таких проектов не нашлось</h3><button class="pill dark" type="button">Сбросить фильтры</button></div>
+    </section>
+    <section id="contact" class="wrap contact" aria-labelledby="ask">
+      <div><h2 id="ask">Обсудим проект?</h2>
+      <p>Напишите, что хотите автоматизировать. Разберём задачу, обсудим сроки и стоимость.</p></div>
+      <a class="pill" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>@neuralguy<svg><use href="#out"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrap"><span>© Евгений · neuralguy</span><a href="https://github.com/neuralguy" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a><a class="up" href="#top">Наверх<svg><use href="#down"/></svg></a></footer>
+  <dialog aria-labelledby="project-name">
+    <form method="dialog"><button aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button></form>
+    <div class="detail"></div>
+    <a class="pill purple" id="discuss" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить похожий проект<svg><use href="#out"/></svg></a>
+  </dialog>
+</body>
+</html>
