@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Евгений — Telegram-боты, Mini Apps и автоматизация | neuralguy</title>
   <meta name="description" content="Портфолио Евгения, Python-разработчика. Примеры Telegram-ботов, Mini Apps, ИИ-сервисов и автоматизации для бизнеса. Смотрите проекты и пишите в Telegram.">
-  <meta name="theme-color" content="#f8f8fb">
+  <meta name="theme-color" content="#faf9f4">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://neuralguy.github.io/">
@@ -30,37 +30,27 @@
     <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
     <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.85 3.8c.74.29.56 1.49.41 2.45l-2.87 13.42c-.22 1.09-.82 1.54-1.82.96l-5.69-4.17-2.74 2.65c-.35.33-.58.57-1.13.57l.42-5.79L19 4.99c.44-.42-.11-.59-.69-.23L5.25 12.99.97 11.63c-.99-.31-1.06-1 .21-1.5l19.3-7.45c.87-.32 1.51-.1 1.37 1.12Z" transform="translate(1 1) scale(.96)"/></symbol>
     <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
-    <symbol id="spark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0c2 11.5 4.5 14 16 16-11.5 2-14 4.5-16 16C14 20.5 11.5 18 0 16 11.5 14 14 11.5 16 0"/></symbol>
   </svg>
   <header class="wrap">
     <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">neuralguy</a>
-    <nav aria-label="Меню"><a href="#projects">Проекты</a><a href="#contact">Контакты</a></nav>
-    <a class="pill dark header-link" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Написать<span> в Telegram</span></a>
+    <nav aria-label="Меню"><a href="#projects">Проекты</a><a href="#skills">Навыки</a><a href="#contact">Контакты</a></nav>
+    <a class="header-link" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Telegram</a>
   </header>
   <main>
     <section class="wrap hero" aria-labelledby="main-title">
       <div class="intro">
-        <p class="eyebrow"><i></i>Евгений <span>/</span> Python-разработчик</p>
-        <h1 id="main-title">Telegram-боты<br>и <em>автоматизация</em><br>для бизнеса</h1>
-        <p class="lead">Создаю ботов, Mini Apps и ИИ-сервисы, которые принимают заказы, отвечают клиентам и&nbsp;готовят документы.</p>
+        <h1 id="main-title">Telegram-боты<br>и веб-сервисы</h1>
+        <p class="lead">Я Евгений, Python-разработчик. Пишу ботов и Mini Apps для Telegram, подключаю оплату и автоматизирую работу с&nbsp;заказами и документами.</p>
         <div class="actions">
-          <a class="pill purple" href="#projects">Мои проекты<svg><use href="#down"/></svg></a>
-          <a class="text-link" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить задачу<svg><use href="#out"/></svg></a>
+          <a href="#projects">Смотреть проекты<svg><use href="#down"/></svg></a>
+          <a href="#contact">Связаться<svg><use href="#down"/></svg></a>
         </div>
       </div>
-      <div class="stage" aria-hidden="true">
-        <div class="orbit"></div>
-        <div class="floor"></div>
-        <img class="bot" src="assets/robot.webp" fetchpriority="high" width="1250" height="1250" alt="">
-        <img class="plane token" src="assets/plane.webp" width="320" height="320" alt="">
-        <img class="chat token" src="assets/chat.webp" width="320" height="320" alt="">
-        <img class="code token" src="assets/code.webp" width="320" height="320" alt="">
-        <svg viewBox="0 0 32 32" class="spark s1"><use href="#spark"/></svg><svg viewBox="0 0 32 32" class="spark s2"><use href="#spark"/></svg><svg viewBox="0 0 32 32" class="spark s3"><use href="#spark"/></svg>
-      </div>
+      <img class="bot" src="assets/robot.svg" fetchpriority="high" width="440" height="330" alt="">
     </section>
     <section id="projects" class="wrap projects" aria-labelledby="heading">
       <div class="section-head">
-        <h2 id="heading">Мои проекты <sup id="total"></sup></h2>
+        <h2 id="heading">Проекты <sup id="total"></sup></h2>
         <label class="search"><svg><use href="#lens"/></svg><input type="search" id="search" placeholder="Поиск по проектам" aria-label="Поиск по проектам" autocomplete="off"></label>
       </div>
       <div class="filters" role="group" aria-label="Категории проектов"></div>
@@ -70,17 +60,38 @@
       <nav class="pagination" aria-label="Страницы проектов" hidden></nav>
       <div class="empty" hidden><h3>Таких проектов не нашлось</h3><button class="pill dark" type="button">Сбросить фильтры</button></div>
     </section>
+    <section id="skills" class="wrap skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навыки</h2>
+      <dl>
+        <div><dt>Telegram</dt><dd>На aiogram пишу ботов с меню, оплатой и разными правами доступа. Для работы с чатами и каналами через клиентский API Telegram использую Pyrogram.</dd></div>
+        <div><dt>Веб-сервисы и Mini Apps</dt><dd>Разрабатываю API на FastAPI, проверяю входные данные с помощью Pydantic. Интерфейсы собираю на React и оформляю с Tailwind CSS.</dd></div>
+        <div><dt>Поиск по документам и ИИ</dt><dd>С помощью FAISS нахожу фрагменты документов по смыслу. В LangChain и LangGraph связываю поиск, вызовы модели и проверку ответа.</dd></div>
+        <div><dt>Анализ данных и машинное обучение</dt><dd>Готовлю данные в pandas и NumPy, обучаю и сравниваю модели в scikit-learn. Для нейронных сетей использую PyTorch и Keras.</dd></div>
+        <div><dt>Базы данных</dt><dd>Описываю модели в SQLAlchemy и веду миграции в Alembic. Для SQLite использую aiosqlite, для PostgreSQL — asyncpg, для MongoDB — Motor. В Redis храню кеш и состояния диалогов.</dd></div>
+        <div><dt>Сбор данных с сайтов</dt><dd>Загружаю страницы через HTTPX и разбираю HTML с BeautifulSoup4. Если данные появляются после действий в браузере, автоматизирую их с помощью Playwright и Camoufox.</dd></div>
+        <div><dt>Очереди и события</dt><dd>Через RabbitMQ передаю фоновые задачи обработчикам, например генерацию отчётов. Для обмена потоками событий между сервисами использую Kafka.</dd></div>
+        <div><dt>Тестирование</dt><dd>Пишу тесты на pytest. С помощью pytest-mock подменяю ответы внешних API и проверяю обработку ошибок, а через pytest-cov отслеживаю покрытие кода.</dd></div>
+        <div><dt>Развёртывание</dt><dd>Веду код в Git, собираю приложения в Docker и разворачиваю их на Linux. Пишу скрипты на Bash и настраиваю Nginx для перенаправления запросов к сервисам.</dd></div>
+        <div><dt>Мониторинг</dt><dd>Собираю метрики сервисов в Prometheus. В Grafana настраиваю графики, чтобы видеть время ответа, нагрузку и частоту ошибок.</dd></div>
+      </dl>
+    </section>
     <section id="contact" class="wrap contact" aria-labelledby="ask">
-      <div><h2 id="ask">Обсудим проект?</h2>
-      <p>Напишите, что хотите автоматизировать. Разберём задачу, обсудим сроки и стоимость.</p></div>
-      <a class="pill" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>@neuralguy<svg><use href="#out"/></svg></a>
+      <div><h2 id="ask">Контакты</h2>
+        <p>Напишите мне в Telegram, на почту или на Kwork. Если есть пример того, что хотите сделать, пришлите ссылку или скриншот.</p>
+      </div>
+      <address>
+        <a href="https://t.me/neuralguy" target="_blank" rel="noopener"><span>Telegram</span>@neuralguy<svg><use href="#out"/></svg></a>
+        <a href="mailto:neuralguyy@gmail.com"><span>Почта</span>neuralguyy@gmail.com<svg><use href="#out"/></svg></a>
+        <a href="https://kwork.ru/user/neuralguy" target="_blank" rel="noopener"><span>Kwork</span>neuralguy<svg><use href="#out"/></svg></a>
+        <a href="https://github.com/neuralguy" target="_blank" rel="noopener"><span>GitHub</span>neuralguy<svg><use href="#out"/></svg></a>
+      </address>
     </section>
   </main>
-  <footer class="wrap"><span>© Евгений · neuralguy</span><a href="https://github.com/neuralguy" target="_blank" rel="noopener">GitHub<svg><use href="#out"/></svg></a><a class="up" href="#top">Наверх<svg><use href="#down"/></svg></a></footer>
+  <footer class="wrap"><span>© Евгений · neuralguy</span><a class="up" href="#top">Наверх<svg><use href="#down"/></svg></a></footer>
   <dialog id="project" aria-labelledby="project-name">
     <div class="close-bar"><button class="dialog-close" type="button" aria-label="Закрыть проект" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
     <div class="detail"></div>
-    <a class="pill purple" id="discuss" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить похожий проект<svg><use href="#out"/></svg></a>
+    <a class="pill dark" id="discuss" href="https://t.me/neuralguy" target="_blank" rel="noopener">Обсудить похожий проект<svg><use href="#out"/></svg></a>
   </dialog>
   <dialog id="screen-viewer" aria-labelledby="viewer-title">
     <div class="viewer-layout">
