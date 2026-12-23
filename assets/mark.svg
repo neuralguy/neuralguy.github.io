@@ -1,15 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 278">
-  <defs>
-    <pattern id="fold" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
-      <path d="M0 0V4" stroke="#172e96" stroke-width="2"/>
-    </pattern>
-  </defs>
-  <path fill="#132670" d="M130 150 376 22 155 257Z"/>
-  <path fill="#7594ff" d="M155 257 180 173 376 22Z"/>
-  <path fill="url(#fold)" d="M155 257 180 173 376 22Z"/>
-  <path fill="#456cff" d="M12 104 376 22 130 150Z"/>
-  <path fill="#234ce0" d="M180 173 376 22 292 236Z"/>
-  <path fill="#1738bb" d="M180 173 376 22 201 185Z"/>
-  <path d="m61 104 122-34m-39 62L341 38M194 170 354 41" fill="none" stroke="#b6c8ff" stroke-width="1.5"/>
-  <path d="m261 193 22 13m-9-17 12 7" fill="none" stroke="#fffdf5" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42">
+  <path fill="#202321" d="M4 17C4 8.8 9.5 5 18 5h6c9.5 0 15 5.2 15 14v2c0 8.5-5.3 13-14 13h-7L10 39a1.4 1.4 0 0 1-2.1-1.6l1-6C5.8 29.3 4 25.5 4 21z"/>
+  <g fill="none" stroke="#faf9f4" stroke-linecap="round" stroke-width="5" transform="skewX(-9)"><path d="M19 16v7m11-7v7"/></g>
 </svg>
