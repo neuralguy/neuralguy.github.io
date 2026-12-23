@@ -14,6 +14,17 @@ const zoomButton = viewer.querySelector('.viewer-zoom');
 const statusText = document.querySelector('#status');
 const categories = ['Все', 'Telegram-боты', 'Mini Apps', 'ИИ', 'Автоматизация', 'Документы', 'Мониторинг'];
 const arrow = '<svg aria-hidden="true"><use href="#out"/></svg>';
+const plane = document.querySelector('.airmail');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const flight = document.querySelector('.flight');
+const sections = Array.from(document.querySelectorAll('header nav a'), link => ({link, target: document.querySelector(link.hash)}));
+const skillSection = document.querySelector('#skills');
+const skills = [...skillSection.querySelectorAll('dl > div')];
+const postmark = document.querySelector('.postmark');
+const counter = postmark.querySelector('span');
+let currentSkill;
+let currentSection;
+let frame;
 let active = 'Все';
 let modalSource;
 let project;
@@ -40,11 +51,21 @@ function tags(item) {
   return item.tags.map(tag => `<span>${tag}</span>`).join('');
 }
 
+const reveal = new IntersectionObserver(entries => {
+  for (const {target, isIntersecting} of entries) {
+    if (!isIntersecting) continue;
+    reveal.unobserve(target);
+    if (reducedMotion.matches || target.matches(':focus-within')) continue;
+    target.classList.add('arrived');
+  }
+});
+
 function render(page = 1) {
   const terms = normalize(search.value).split(' ');
   const matches = projects.filter((item, index) => (active === 'Все' || item.tags.includes(active)) && terms.every(term => inventory[index].includes(term)));
   const pages = Math.ceil(matches.length / pageSize);
   const start = (page - 1) * pageSize;
+  for (const card of gallery.children) reveal.unobserve(card);
   gallery.innerHTML = matches.slice(start, start + pageSize).map(item => `
     <button class="card" type="button" data-id="${item.id}" aria-haspopup="dialog">
       <span class="art ${item.art}"><img src="${screenPath(item.id)}" alt="" loading="lazy"></span>
@@ -52,6 +73,7 @@ function render(page = 1) {
       <strong>${item.name}</strong>
       <span class="summary">${item.summary}</span>
     </button>`).join('');
+  for (const card of gallery.children) reveal.observe(card);
   pagination.hidden = pages < 2;
   pagination.innerHTML = pages < 2 ? '' : Array.from({length: pages}, (_, index) => {
     const number = index + 1;
@@ -230,6 +252,51 @@ function bindDismiss(dialog, button, dismiss) {
     if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dismiss();
   });
 }
+
+function trackScroll() {
+  frame = null;
+  const distance = document.documentElement.scrollHeight - innerHeight;
+  const progress = Math.max(0, Math.min(1, scrollY / Math.max(distance, 1)));
+  const next = sections.filter(({target}) => target.getBoundingClientRect().top <= innerHeight * .35 || progress >= .999).at(-1);
+  const bounds = skillSection.getBoundingClientRect();
+  const inside = bounds.top < innerHeight && bounds.bottom > 0;
+  const skill = inside ? skills.filter(row => row.getBoundingClientRect().top < Math.min(230, innerHeight * .48)).at(-1) || skills[0] : null;
+  flight.style.setProperty('--progress', progress);
+  if (next !== currentSection) {
+    currentSection?.link.removeAttribute('aria-current');
+    next?.link.setAttribute('aria-current', 'location');
+    currentSection = next;
+  }
+  if (inside && !reducedMotion.matches) {
+    postmark.style.setProperty('--turn', `${(innerHeight - bounds.top) / (innerHeight + bounds.height)}turn`);
+  }
+  if (skill && skill !== currentSkill) {
+    currentSkill?.classList.remove('current');
+    skill.classList.add('current');
+    currentSkill = skill;
+    counter.textContent = String(skills.indexOf(skill) + 1).padStart(2, '0');
+  }
+}
+
+function queueScroll() {
+  frame ??= requestAnimationFrame(trackScroll);
+}
+
+for (const element of [...skills, document.querySelector('.contact'), document.querySelector('.section-head')]) reveal.observe(element);
+window.addEventListener('scroll', queueScroll, {passive: true});
+window.addEventListener('resize', queueScroll);
+new ResizeObserver(queueScroll).observe(document.body);
+
+plane.addEventListener('click', () => {
+  if (plane.classList.contains('flying')) return;
+  plane.classList.add('launched', 'flying');
+  const label = plane.querySelector('span').lastChild;
+  label.textContent = 'В полёте';
+  setTimeout(() => {
+    plane.classList.remove('flying');
+    label.textContent = 'Ещё раз';
+  }, reducedMotion.matches ? 600 : 1400);
+});
 
 filters.innerHTML = categories.map(tag => `<button type="button">${tag}</button>`).join('');
 filters.addEventListener('click', event => {

@@ -11,12 +11,14 @@
   <meta property="og:url" content="https://neuralguy.github.io/">
   <meta property="og:title" content="Евгений · Боты и автоматизация для бизнеса">
   <meta property="og:description" content="Портфолио Python-разработчика: от ботов для доставки до ИИ-студии внутри Telegram.">
-  <meta property="og:image" content="https://neuralguy.github.io/assets/preview.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://neuralguy.github.io/assets/screens/neuromaster/2.webp">
+  <meta property="og:image:alt" content="Галерея в NeuroMaster — одном из моих Telegram Mini Apps">
+  <meta property="og:image:width" content="848">
+  <meta property="og:image:height" content="1190">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://neuralguy.github.io/">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/mark.svg" as="image">
   <link rel="preload" href="assets/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -31,22 +33,32 @@
     <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.85 3.8c.74.29.56 1.49.41 2.45l-2.87 13.42c-.22 1.09-.82 1.54-1.82.96l-5.69-4.17-2.74 2.65c-.35.33-.58.57-1.13.57l.42-5.79L19 4.99c.44-.42-.11-.59-.69-.23L5.25 12.99.97 11.63c-.99-.31-1.06-1 .21-1.5l19.3-7.45c.87-.32 1.51-.1 1.37 1.12Z" transform="translate(1 1) scale(.96)"/></symbol>
     <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></symbol>
   </svg>
-  <header class="wrap">
-    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">neuralguy</a>
-    <nav aria-label="Меню"><a href="#projects">Проекты</a><a href="#skills">Навыки</a><a href="#contact">Контакты</a></nav>
-    <a class="header-link" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Telegram</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">neuralguy</a>
+      <nav aria-label="Меню"><a href="#projects">Проекты</a><a href="#skills">Навыки</a><a href="#contact">Контакты</a></nav>
+      <a class="header-link" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Telegram</a>
+    </div>
+    <div class="flight" aria-hidden="true"><img src="assets/mark.svg" width="28" height="20" alt=""></div>
   </header>
   <main>
     <section class="wrap hero" aria-labelledby="main-title">
       <div class="intro">
-        <h1 id="main-title">Telegram-боты<br>и веб-сервисы</h1>
+        <h1 id="main-title"><span>Telegram-боты</span> <em>и веб-сервисы<svg viewBox="0 0 460 28" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M3 23Q190 -3 453 10Q351 11 293 19"/></svg></em></h1>
         <p class="lead">Я Евгений, Python-разработчик. Пишу ботов и Mini Apps для Telegram, подключаю оплату и автоматизирую работу с&nbsp;заказами и документами.</p>
         <div class="actions">
           <a href="#projects">Смотреть проекты<svg><use href="#down"/></svg></a>
           <a href="#contact">Связаться<svg><use href="#down"/></svg></a>
         </div>
       </div>
-      <img class="bot" src="assets/robot.svg" fetchpriority="high" width="440" height="330" alt="">
+      <button class="airmail" type="button" aria-label="Запустить бумажный самолётик">
+        <svg class="route" viewBox="0 0 530 370" aria-hidden="true">
+          <circle cx="346" cy="179" r="153"/>
+          <path d="M8 246C89 169 178 270 130 316S4 291 86 262C165 235 198 263 263 210"/>
+        </svg>
+        <img class="plane" src="assets/mark.svg" alt="" width="390" height="278">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>Запустить</span>
+      </button>
     </section>
     <section id="projects" class="wrap projects" aria-labelledby="heading">
       <div class="section-head">
@@ -61,7 +73,17 @@
       <div class="empty" hidden><h3>Таких проектов не нашлось</h3><button class="pill dark" type="button">Сбросить фильтры</button></div>
     </section>
     <section id="skills" class="wrap skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Навыки</h2>
+      <div class="skills-head">
+        <h2 id="skills-title">Навыки</h2>
+        <div class="postmark" aria-hidden="true">
+          <svg viewBox="0 0 220 220">
+            <path id="ring" d="M110 26a84 84 0 1 1 0 168a84 84 0 1 1 0-168" stroke="none"/>
+            <circle cx="110" cy="110" r="104"/><circle cx="110" cy="110" r="75"/>
+            <text><textPath href="#ring" textLength="525">NEURALGUY / PYTHON / NEURALGUY / PYTHON /</textPath></text>
+          </svg>
+          <span>01</span>
+        </div>
+      </div>
       <dl>
         <div><dt>Telegram</dt><dd>На aiogram пишу ботов с меню, оплатой и разными правами доступа. Для работы с чатами и каналами через клиентский API Telegram использую Pyrogram.</dd></div>
         <div><dt>Веб-сервисы и Mini Apps</dt><dd>Разрабатываю API на FastAPI, проверяю входные данные с помощью Pydantic. Интерфейсы собираю на React и оформляю с Tailwind CSS.</dd></div>
@@ -75,9 +97,11 @@
         <div><dt>Мониторинг</dt><dd>Собираю метрики сервисов в Prometheus. В Grafana настраиваю графики, чтобы видеть время ответа, нагрузку и частоту ошибок.</dd></div>
       </dl>
     </section>
-    <section id="contact" class="wrap contact" aria-labelledby="ask">
-      <div><h2 id="ask">Контакты</h2>
+    <section id="contact" aria-labelledby="ask">
+      <div class="wrap contact">
+      <div class="letter"><h2 id="ask">Контакты</h2>
         <p>Напишите мне в Telegram, на почту или на Kwork. Если есть пример того, что хотите сделать, пришлите ссылку или скриншот.</p>
+        <svg class="signature" viewBox="0 0 224 62" aria-hidden="true"><path pathLength="1" d="M4 35Q95 -4 71 16C45 37 25 51 24 48C21 42 100 -5 102 9C105 23 48 65 54 53C59 43 114 4 117 18Q118 22 107 34Q146 7 125 35Q151 16 145 29C139 42 165 27 174 23M206 14Q163 57 87 56"/></svg>
       </div>
       <address>
         <a href="https://t.me/neuralguy" target="_blank" rel="noopener"><span>Telegram</span>@neuralguy<svg><use href="#out"/></svg></a>
@@ -85,6 +109,7 @@
         <a href="https://kwork.ru/user/neuralguy" target="_blank" rel="noopener"><span>Kwork</span>neuralguy<svg><use href="#out"/></svg></a>
         <a href="https://github.com/neuralguy" target="_blank" rel="noopener"><span>GitHub</span>neuralguy<svg><use href="#out"/></svg></a>
       </address>
+      </div>
     </section>
   </main>
   <footer class="wrap"><span>© Евгений · neuralguy</span><a class="up" href="#top">Наверх<svg><use href="#down"/></svg></a></footer>
