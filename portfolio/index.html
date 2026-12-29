@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лендинги и Telegram-боты · Портфолио Евгения</title>
+  <meta name="description" content="Три интерактивных лендинга и пять проектов для Telegram. Откройте сайты, посмотрите диалоги с ботами и экраны мини-приложений.">
+  <meta name="theme-color" content="#fcfbf8">
+  <link rel="canonical" href="https://neuralguy.github.io/portfolio/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neuralguy.github.io/portfolio/">
+  <meta property="og:title" content="Лендинги и Telegram-боты · Портфолио Евгения">
+  <meta property="og:description" content="Сайты для фрирайд-тура, наушников и архитектурного бюро. Боты и мини-приложения для работы с голосом, изображениями, документами и данными.">
+  <meta property="og:image" content="https://neuralguy.github.io/portfolio/covers/portfolio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/Onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c1d24'/%3E%3Cpath d='M8 24V9l16 14V8' stroke='%23b3a5ff' fill='none' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.6 3.8c.8.2.6 1.4.5 2L19 20.1c-.2 1.1-.9 1.4-1.8.8l-6-4.4c-1.1-.8-.7-1.4 0-2l7.2-6.7c.5-.5.2-.8-.4-.4L8.1 14c-.6.4-1 .4-1.7.2l-4.1-1.3c-1.1-.4-1.1-1.1.1-1.6l17.8-7.2c.4-.2 1-.4 1.4-.3Z"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4.5-9v14M12 2v20m4.5-15v10M21 9v6"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h8M3 6h.4M3 12h.4M3 18h.4"/></symbol>
+    <symbol id="language" viewBox="0 0 24 24"><path d="M2 5h12M8 2v3M5 8c1 3.6 3.6 6 6.3 7.3M12 5c-.6 6.1-4.6 10-9 12M12 22l5-12 5 12m-8.5-4h7"/></symbol>
+    <symbol id="settings" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 18 2.8-.5 3.5-4.1-7.1-4 1.5-1.6 9.5 1L18 3.7c2.4-2.4 4.7-.1 2.4 2.3l-5.2 4.8 1.1 9.4-1.7 1.6-4-7.1-4.1 3.5-.5 2.9-1 1L2 19z"/></symbol>
+    <symbol id="route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H17a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h9.5"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M4 17c0-2 2-2 2-8a6 6 0 0 1 12 0c0 6 2 6 2 8H4Zm6 3a2.3 2.3 0 0 0 4 0"/></symbol>
+    <symbol id="ticket" viewBox="0 0 24 24"><path d="M2 5h20v4a3 3 0 0 0 0 6v4H2v-4a3 3 0 0 0 0-6V5Zm13 0v2m0 4v2m0 4v2"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m4 18 5-5 3 3 5-6 4 5"/></symbol>
+    <symbol id="photos" viewBox="0 0 24 24"><path d="M3 7v12a2 2 0 0 0 2 2h12"/><rect x="7" y="3" width="14" height="14" rx="2"/><path d="m8 15 4-4 3 2 3-4 3 4"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+    <symbol id="document" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 5h4"/></symbol>
+    <symbol id="table" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 9h20M2 15h20M9 9v12"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M3 7h17l-4-4m5 14H4l4 4"/></symbol>
+    <symbol id="split" viewBox="0 0 24 24"><path d="M12 21v-5c0-6-7-5-7-12m7 12c0-6 7-5 7-12M2 7l3-3 3 3m8 0 3-3 3 3"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M6 15l5-6 4 3 6-8"/></symbol>
+    <symbol id="candles" viewBox="0 0 24 24"><path d="M7 6V3m0 13v5m10-11V3m0 15v3"/><rect x="4" y="6" width="6" height="10" rx="1"/><rect x="14" y="10" width="6" height="8" rx="1"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M2 4q6-2 10 1 4-3 10-1v15q-6-2-10 1-4-3-10-1ZM12 5v15"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header class="top wrap">
+    <a class="brand" href="#" aria-label="В начало портфолио"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M8 24V9l16 14V8" stroke="#bcaeff" stroke-width="4" stroke-linejoin="round" fill="none"/></svg>neuralguy</a>
+    <h1>Портфолио</h1>
+    <nav aria-label="Разделы портфолио">
+      <a href="#landings">Лендинги</a>
+      <a href="#bots">Telegram-боты</a>
+    </nav>
+    <a class="contact" href="https://t.me/neuralguy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#telegram"/></svg>Обсудить проект</a>
+  </header>
+  <main class="wrap">
+    <section id="landings" aria-labelledby="sites-title">
+      <h2 id="sites-title">Лендинги<sup>03</sup></h2>
+      <div class="sites">
+        <a href="kamchatka/">
+          <img src="covers/kamchatka.webp" width="1056" height="660" alt="">
+          <h3>Камчатка</h3>
+          <p>Фрирайд-тур SNEG</p>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+        <a href="aether/">
+          <img src="covers/aether.webp" width="1056" height="660" alt="">
+          <h3>Aether 01</h3>
+          <p>Беспроводные наушники</p>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+        <a href="forma/">
+          <img src="covers/forma.webp" width="1056" height="660" alt="">
+          <h3>FORMA</h3>
+          <p>Архитектурное бюро</p>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </section>
+    <section id="bots" aria-labelledby="bots-title">
+      <div class="bot-heading">
+        <h2 id="bots-title">Telegram-боты<sup>05</sup></h2>
+        <nav aria-label="Telegram-боты">
+          <a href="#TranscribeBot">Голос в текст</a>
+          <a href="#AviasalesBot">Авиабилеты</a>
+          <a href="#NeuroMaster">NeuroMaster</a>
+          <a href="#sheet2docxBot">Excel и Word</a>
+          <a href="#CryptoLearnBot">Barakat AI</a>
+        </nav>
+      </div>
+    <article id="TranscribeBot" aria-labelledby="voice-title">
+      <header class="intro">
+        <p class="category">01 <span></span> Распознавание речи</p>
+        <h3 id="voice-title">Голос в текст<span>.</span></h3>
+        <p class="description">Голосовое можно прочитать, когда слушать неудобно. Бот распознаёт речь в аудио и видеокружках, выделяет главное и переводит текст прямо в чате.</p>
+      </header>
+      <div class="steps" aria-label="Скриншоты бота для расшифровки">
+        <a href="bots/TranscribeBot/01-transcript.webp" aria-current="step"><svg><use href="#sound"/></svg><span><b>Расшифровка</b><small>Пользователь переслал запись на 15 секунд и получил полный текст сообщения.</small></span></a>
+        <a href="bots/TranscribeBot/02-summary.webp"><svg><use href="#list"/></svg><span><b>Краткий пересказ</b><small>То же голосовое в двух пунктах. Кнопки «Короче» и «Длиннее» меняют подробность пересказа.</small></span></a>
+        <a href="bots/TranscribeBot/03-translation.webp"><svg><use href="#language"/></svg><span><b>Перевод</b><small>Бот перевёл фразу на русский. К исходному тексту можно вернуться одной кнопкой.</small></span></a>
+        <a href="bots/TranscribeBot/04-settings.webp"><svg><use href="#settings"/></svg><span><b>Настройка режимов</b><small>Пользователь оставил два действия под ответом: показать оригинал и предложить, что ответить.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> Whisper <i></i> Groq</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="none" aria-hidden="true">
+          <defs><path id="wave" d="M-30 260C64 110 102 160 160 278S261 420 340 330 500 60 678 370"/></defs>
+          <g transform="rotate(-20 320 320)">
+            <use href="#wave"/><use href="#wave" y="10"/><use href="#wave" y="20"/><use href="#wave" y="30"/><use href="#wave" y="40"/><use href="#wave" y="50"/><use href="#wave" y="60"/><use href="#wave" y="70"/><use href="#wave" y="80"/><use href="#wave" y="90"/><use href="#wave" y="100"/><use href="#wave" y="110"/><use href="#wave" y="120"/><use href="#wave" y="130"/><use href="#wave" y="140"/><use href="#wave" y="150"/><use href="#wave" y="160"/><use href="#wave" y="170"/><use href="#wave" y="180"/><use href="#wave" y="190"/><use href="#wave" y="200"/>
+          </g>
+        </svg>
+        <a class="shot" href="bots/TranscribeBot/01-transcript.webp" aria-label="Увеличить скриншот"><img src="bots/TranscribeBot/01-transcript.webp" width="625" height="602" alt="Голос в текст: расшифровка голосового сообщения длительностью 15 секунд"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="AviasalesBot" aria-labelledby="flights-title">
+      <header class="intro">
+        <p class="category">02 <span></span> Мониторинг цен</p>
+        <h3 id="flights-title">Авиабилеты<span>.</span></h3>
+        <p class="description">Путешественник пишет маршрут обычным сообщением. Бот уточняет даты, сравнивает варианты и присылает уведомление, когда цена снижается.</p>
+      </header>
+      <div class="steps" aria-label="Скриншоты бота для поиска авиабилетов">
+        <a href="bots/AviasalesBot/01-tracking.webp" aria-current="step"><svg><use href="#bell"/></svg><span><b>Отслеживание цены</b><small>«Весь март» — этого ответа хватает, чтобы бот запомнил даты для маршрута Москва → Челябинск.</small></span></a>
+        <a href="bots/AviasalesBot/02-destinations.webp"><svg><use href="#plane"/></svg><span><b>Подбор направлений</b><small>На запрос о перелёте в Египет бот сравнил цены до Каира, Хургады и Шарм-эш-Шейха.</small></span></a>
+        <a href="bots/AviasalesBot/03-routes.webp"><svg><use href="#route"/></svg><span><b>Мои маршруты</b><small>В списке видны даты, лимит и последняя найденная цена. Чем ближе вылет, тем чаще бот проверяет билеты.</small></span></a>
+        <a href="bots/AviasalesBot/04-menu.webp"><svg><use href="#ticket"/></svg><span><b>Стартовое меню</b><small>Можно написать запрос своими словами или выбрать действие под сообщением и получить подсказку.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> Travelpayouts API <i></i> SQLite</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g transform="rotate(28 308 446)">
+            <circle cx="308" cy="446" r="366"/><ellipse cx="308" cy="446" rx="291" ry="366"/><ellipse cx="308" cy="446" rx="155" ry="366"/>
+            <path d="M308 80v732M-58 446h732M-31 308Q308 380 647 308M-31 584Q308 512 647 584M48 189Q308 291 568 189M48 703Q308 601 568 703"/>
+          </g>
+          <path class="path" d="M-40 545C77 585 126 435 83 399S-10 499 105 484 343 109 555 104"/>
+          <use href="#plane" x="550" y="82" width="40" height="40" stroke-width="1.3" transform="rotate(44 570 102)"/>
+        </svg>
+        <a class="shot" href="bots/AviasalesBot/01-tracking.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/AviasalesBot/01-tracking.webp" width="625" height="442" alt="Авиабилеты: бот уточняет даты и подтверждает отслеживание цены по маршруту Москва — Челябинск"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="NeuroMaster" aria-labelledby="studio-title">
+      <header class="intro">
+        <p class="category">03 <span></span> Генерация изображений и видео</p>
+        <h3 id="studio-title">NeuroMaster<span>.</span></h3>
+        <p class="description">Бот открывает в Telegram студию, где можно создать иллюстрацию по описанию или оживить фотографию. Картинки и ролики сохраняются в личной галерее.</p>
+      </header>
+      <div class="steps" aria-label="Экраны мини-приложения NeuroMaster">
+        <a href="bots/NeuroMaster/04-gallery.webp" aria-current="step"><svg><use href="#photos"/></svg><span><b>Галерея работ</b><small>Фильтр «Фото» оставил четыре иллюстрации. Пейзаж с зелёной луной отмечен звёздочкой и доступен в избранном.</small></span></a>
+        <a href="bots/NeuroMaster/01-image.webp"><svg><use href="#image"/></svg><span><b>Изображение по описанию</b><small>Для широкого кадра с планетой над горной долиной выбраны Flux 2 Pro и формат 16:9.</small></span></a>
+        <a href="bots/NeuroMaster/02-models.webp"><svg><use href="#settings"/></svg><span><b>Выбор модели</b><small>Рядом с каждой моделью указана стоимость в токенах. Сравнить варианты можно до запуска генерации.</small></span></a>
+        <a href="bots/NeuroMaster/03-video.webp"><svg><use href="#video"/></svg><span><b>Сценарий для видео</b><small>На вкладке «Видео» пользователь выбрал Kling 3.0 и описал движение камеры над долиной на рассвете.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> FastAPI <i></i> React</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><ellipse id="orb" cx="320" cy="320" rx="163" ry="370"/></defs>
+          <use href="#orb"/><use href="#orb" transform="rotate(15 320 320)"/><use href="#orb" transform="rotate(30 320 320)"/><use href="#orb" transform="rotate(45 320 320)"/><use href="#orb" transform="rotate(60 320 320)"/><use href="#orb" transform="rotate(75 320 320)"/><use href="#orb" transform="rotate(90 320 320)"/><use href="#orb" transform="rotate(105 320 320)"/><use href="#orb" transform="rotate(120 320 320)"/><use href="#orb" transform="rotate(135 320 320)"/><use href="#orb" transform="rotate(150 320 320)"/><use href="#orb" transform="rotate(165 320 320)"/>
+        </svg>
+        <a class="shot" href="bots/NeuroMaster/04-gallery.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/NeuroMaster/04-gallery.webp" width="848" height="1190" alt="NeuroMaster: галерея с фильтрами и четырьмя демонстрационными работами"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="sheet2docxBot" aria-labelledby="sheets-title">
+      <header class="intro">
+        <p class="category">04 <span></span> Документы для магазина</p>
+        <h3 id="sheets-title">Excel и Word<span>.</span></h3>
+        <p class="description">Сотрудник отправляет боту таблицу со скидками и получает готовый прайс в Word. Второй режим сравнивает остатки товаров до и после переноса данных.</p>
+      </header>
+      <div class="steps" aria-label="Примеры документов на тестовых данных">
+        <a href="bots/sheet2docxBot/01-prices.webp" aria-current="step"><svg><use href="#document"/></svg><span><b>Прайс в Word</b><small>Бот разделил акции по датам, сгруппировал товары в наборы и зачеркнул старые цены.</small></span></a>
+        <a href="bots/sheet2docxBot/02-source.webp"><svg><use href="#table"/></svg><span><b>Исходная таблица</b><small>В Excel у каждого товара есть код, две цены и срок акции. Например, с 1 по 15 марта кофе «Кения» стоит 990 ₽ вместо 1 200 ₽.</small></span></a>
+        <a href="bots/sheet2docxBot/03-compare.webp"><svg><use href="#compare"/></svg><span><b>Сверка остатков</b><small>В отчёт попали 15 товаров с расхождениями. Красным отмечена недостача, зелёным — излишек.</small></span></a>
+        <a href="bots/sheet2docxBot/04-splits.webp"><svg><use href="#split"/></svg><span><b>Разбиение строк</b><small>Шесть чашек «Север» записали двумя строками: 2 и 4. На отдельном листе видно, что общее количество не изменилось.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> openpyxl <i></i> python-docx</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><rect id="paper" x="76" y="65" width="488" height="510" rx="22"/></defs>
+          <use href="#paper" transform="rotate(-24 320 320)"/><use href="#paper" transform="rotate(-18 320 320)"/><use href="#paper" transform="rotate(-12 320 320)"/><use href="#paper" transform="rotate(-6 320 320)"/><use href="#paper"/><use href="#paper" transform="rotate(6 320 320)"/><use href="#paper" transform="rotate(12 320 320)"/><use href="#paper" transform="rotate(18 320 320)"/><use href="#paper" transform="rotate(24 320 320)"/>
+        </svg>
+        <a class="shot" href="bots/sheet2docxBot/01-prices.webp" aria-label="Увеличить документ"><img loading="lazy" src="bots/sheet2docxBot/01-prices.webp" width="1265" height="1053" alt="Фрагмент прайса в Word: скидки на кофе и аксессуары за два периода марта"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="CryptoLearnBot" aria-labelledby="training-title">
+      <header class="intro">
+        <p class="category">05 <span></span> Учебный терминал</p>
+        <h3 id="training-title">Barakat AI<span>.</span></h3>
+        <p class="description">Бот запускает тренажёр на узбекском языке. В мини-приложении можно изучать графики, открывать виртуальные сделки и разбирать ошибки без риска для реальных денег.</p>
+      </header>
+      <div class="steps" aria-label="Экраны учебного мини-приложения Barakat AI">
+        <a href="bots/CryptoLearnBot/01-terminal.webp" aria-current="step"><svg><use href="#candles"/></svg><span><b>Виртуальная сделка</b><small>На учебном графике EUR/USD открыта сделка на 30 секунд. Под графиком видны сумма, таймер и история сделок.</small></span></a>
+        <a href="bots/CryptoLearnBot/02-indicators.webp"><svg><use href="#chart"/></svg><span><b>Индикаторы</b><small>На график добавлены полосы Боллинджера и скользящая средняя EMA. Для RSI под графиком появилась отдельная шкала.</small></span></a>
+        <a href="bots/CryptoLearnBot/03-lesson.webp"><svg><use href="#book"/></svg><span><b>Урок о риске</b><small>На примере четырёх ставок видно, как после трёх проигрышей сумма вырастает с 10 до 80 виртуальных долларов.</small></span></a>
+        <a href="bots/CryptoLearnBot/04-quiz.webp"><svg><use href="#check"/></svg><span><b>Тест с разбором</b><small>Даже победа в последней сделке не покрыла прошлые потери. Тренажёр показывает расчёт и объясняет, откуда взялся убыток в 4,40 доллара.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> FastAPI <i></i> React <i></i> TypeScript</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52V0h52"/></pattern>
+            <path id="graph" d="M-30 470 86 320 140 360 292 130 420 252 520 163 584 230 680 40"/>
+          </defs>
+          <rect width="640" height="640" fill="url(#grid)"/>
+          <use href="#graph" y="-48"/><use href="#graph" y="-36"/><use href="#graph" y="-24"/><use href="#graph" y="-12"/><use href="#graph"/><use href="#graph" y="12"/><use href="#graph" y="24"/><use href="#graph" y="36"/><use href="#graph" y="48"/><use href="#graph" y="60"/>
+        </svg>
+        <a class="shot" href="bots/CryptoLearnBot/01-terminal.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/CryptoLearnBot/01-terminal.webp" width="1640" height="1640" alt="Barakat AI: учебный терминал EUR/USD с открытой виртуальной сделкой"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    </section>
+  </main>
+  <footer class="bottom wrap"><span>Диалоги сняты в Telegram Desktop. Мини-приложения и документы показаны на тестовых данных.</span><a href="#">Наверх ↑</a><a href="https://t.me/neuralguy" target="_blank" rel="noopener">@neuralguy <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  <template id="controls">
+    <figcaption>
+      <span class="count" aria-live="polite"></span>
+      <span class="pager">
+        <button type="button" class="prev" aria-label="Предыдущий скриншот"><svg><use href="#arrow"/></svg></button>
+        <button type="button" class="next" aria-label="Следующий скриншот"><svg><use href="#arrow"/></svg></button>
+      </span>
+    </figcaption>
+  </template>
+  <dialog aria-label="Просмотр скриншотов">
+    <button class="close" type="button" aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button>
+    <img alt="">
+    <div class="viewer-bar"><button type="button" class="prev" aria-label="Предыдущий скриншот"><svg><use href="#arrow"/></svg></button><span aria-live="polite"></span><button type="button" class="next" aria-label="Следующий скриншот"><svg><use href="#arrow"/></svg></button></div>
+  </dialog>
+</body>
+</html>

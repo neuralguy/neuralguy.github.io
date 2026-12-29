@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0b0d">
+<title>Aether 01 — беспроводные наушники</title>
+<meta name="description" content="Aether 01 в цвете натурального титана. Фотогалерея, интерактивный обзор деталей и демонстрационный предзаказ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -9 48 48'%3E%3Crect x='-4' y='-9' width='48' height='48' rx='10' fill='%230a0b0d'/%3E%3Cpath fill='%23ff642f' d='M0 28 13.5 2h6L6 28zm10 0L23.5 2h6L16 28zm10 0 10.1-19.5 3.1 6L26 28zm10 0 5.1-9.7L40 28z'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://neuralguy.github.io/portfolio/aether/">
+<meta property="og:title" content="Aether 01 — беспроводные наушники">
+<meta property="og:image" content="https://neuralguy.github.io/portfolio/covers/aether.webp">
+<style>
+:root{--paper:#faf9f6;--ink:#100f0e;--fire:#ff642f;--gutter:5.3vw;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body,h1,h2,p,figure,dl,dd{margin:0}
+body{background:#08090b;color:var(--paper);font:16px/1.4 'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+.skip{position:fixed;top:10px;left:10px;padding:12px 20px;z-index:5;background:var(--paper);color:var(--ink);transform:translateY(-150%)}
+.skip:focus{transform:none}
+button:active,a:active{opacity:.74}
+header a,.gallery,.credits a,.scroll{min-height:44px;display:flex;align-items:center}
+#progress{position:fixed;inset:0 0 auto;height:2px;z-index:3;pointer-events:none;background:var(--fire);transform-origin:left;transform:scaleX(0)}
+::selection{background:var(--fire);color:black}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button{border:0;background:none;padding:0}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+img,svg{display:block}img{width:100%;height:100%;object-fit:cover}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;flex:none}
+.flex,.brand,.pill,.counter,.controls,.micro,.chapter{display:flex;align-items:center}
+.between{justify-content:space-between}
+.micro,.chapter,.counter{font:500 clamp(11px,.84vw,15px)/1.4 var(--mono);letter-spacing:.085em;text-transform:uppercase;gap:14px}
+.split{display:grid;grid-template-columns:1fr 1fr}
+.hero{height:100svh;min-height:max(660px,48vw);display:grid;grid-template-rows:auto 1fr auto;padding:0 var(--gutter);isolation:isolate;position:relative;overflow:hidden}
+.scenery,.scenery:after,.backdrop,.shot{position:absolute;inset:0}
+.scenery{z-index:-1;background:#0a0b0e;overflow:hidden}
+.backdrop{filter:blur(40px) brightness(.77);transform:scale(1.2)}
+.scenery[data-view='1']{background:radial-gradient(ellipse 38% 65% at 68% 32%,#25282c,transparent 95%),linear-gradient(125deg,#101113,#090a0c)}
+.scenery[data-view='1'] .backdrop{visibility:hidden}
+.shot{inset:50.5% auto auto 72%;height:min(75%,55vw);width:auto;transform:translate(-68%,-50%);mask-image:radial-gradient(ellipse 46% 65% at 68% 50%,#000 74%,transparent 100%),linear-gradient(to bottom,transparent,#000 3%,#000 95%,transparent),linear-gradient(to left,transparent,#000 8%);mask-composite:intersect}
+.scenery:after{content:'';background:linear-gradient(90deg,#06070985,transparent 60%),linear-gradient(0deg,#060709ce,transparent 20%,transparent 85%,#0607098a)}
+.scenery[data-view='2'] .shot,.scenery[data-view='4'] .shot{height:100%;width:60%;left:40%;transform:translateY(-50%);object-position:50% 30%;mask-image:linear-gradient(to right,transparent,black 32%)}
+.scenery[data-view='3'] .shot{height:100%;left:33%;width:67%;transform:translateY(-50%);object-position:60% center;mask-image:linear-gradient(90deg,transparent,black 35%)}
+.scenery[data-view='5'] .shot{height:100%;transform:translate(-50%,-50%);mask-image:none}
+.scenery:not([data-view='1']):after{background:linear-gradient(90deg,#060709dc,transparent 74%),linear-gradient(#000e,transparent 20%,transparent 70%,#000e)}
+.scenery:not([data-view='1']) .backdrop{filter:blur(60px) brightness(.35)}
+header{height:clamp(84px,11svh,128px);position:relative;border-bottom:1px solid #ffffff25}
+.menu{display:none}
+.header-actions{gap:20px}
+#menu{margin:0;width:100%;max-width:none;padding:20px var(--gutter) 40px;background:var(--ink)}
+#menu a{display:flex;align-items:center;justify-content:space-between;font-size:clamp(23px,6.6vw,36px);letter-spacing:-.05em;padding:18px 0;border-bottom:1px solid #ffffff35}
+#menu a:after{content:'↘';font-size:.8em;color:var(--fire)}
+#menu p{height:48px;margin-bottom:20px;color:#cfcfcd}
+.brand{gap:12px;font-weight:600;letter-spacing:.16em;font-size:clamp(18px,1.45vw,27px)}
+.mark{width:2em;height:1.55em;fill:currentColor}
+nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:clamp(26px,3vw,72px);font-size:clamp(14px,1vw,19px);color:#e2e2e2}
+nav a,.text-link{position:relative;width:fit-content}
+nav a:after,.text-link:after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:1px;background:currentColor;transform:scaleX(0);transition:transform .35s;transform-origin:left}
+nav a:hover:after,.text-link:hover:after{transform:scaleX(1)}
+.gallery{gap:12px;font-size:clamp(14px,1vw,19px)}
+.gallery svg{width:17px;height:17px;transition:transform .45s}
+.gallery:hover svg{transform:rotate(90deg)}
+.hero-copy{align-self:center;justify-self:start;margin-bottom:1.5vh}
+.hero-copy .micro{font-size:clamp(12px,.86vw,17px);letter-spacing:.115em;color:#e0e0df}
+.lead{font-size:clamp(17px,1.4vw,26px);font-weight:400;line-height:1.5;letter-spacing:-.022em;color:#c5c5c6;margin-bottom:clamp(28px,3vw,60px)}
+h1,h2{font-weight:500;letter-spacing:-.06em;line-height:.94}
+h1{font-size:10.6vw;margin:.15em 0 .19em -.055em;line-height:1;letter-spacing:-.055em;white-space:nowrap;word-spacing:-.06em}
+.model{letter-spacing:-.07em;color:#b9b9b9;background:linear-gradient(155deg,#f9f8f6,#a2a19f 65%,#777);background-clip:text;-webkit-text-fill-color:transparent}
+.wave{width:3.6em;height:2.1em;display:flex;align-items:center;justify-content:space-between}
+.wave i{background:var(--fire);width:5%;min-width:1.5px;transform-origin:center;border-radius:20px;animation:pulse 1.8s ease-in-out 2 alternate}
+@keyframes pulse{0%,30%{transform:scaleY(1)}75%{transform:scaleY(.5)}100%{transform:scaleY(.85)}}
+.action{gap:clamp(22px,2vw,40px);font-size:clamp(17px,1.28vw,23px);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.pill{background:var(--fire);color:var(--ink);border-radius:80px;padding:0 1.65em;height:clamp(54px,4.25vw,76px);font-weight:600;font-size:clamp(15px,1.1vw,20px);gap:2.2em;justify-content:center;transition:background .25s,color .25s}
+.pill:focus-visible{outline-color:var(--fire)}
+.pill svg{transition:transform .35s}
+.pill:hover{background:var(--paper);color:var(--ink)}
+.pill:hover svg{transform:translate(3px,-3px)}
+.hero-bottom{position:relative;padding-bottom:clamp(28px,4.4svh,68px)}
+.previews{display:flex;gap:clamp(8px,.85vw,18px)}
+.preview{width:clamp(54px,5.25vw,104px);height:clamp(48px,4.1vw,78px);border-radius:9px;overflow:hidden;position:relative;background:#18191b;outline:1px solid #ffffff38;outline-offset:-1px}
+.preview img{opacity:.64;transition:opacity .25s,transform .3s}
+.preview:first-child img{object-position:90% center}
+.preview:last-child img{object-position:center bottom}
+.preview[aria-pressed=true]{outline:2px solid var(--fire);outline-offset:3px}
+.preview[aria-pressed=true] img,.preview:hover img{opacity:1}
+.preview:hover img{transform:scale(1.09)}
+.preview:focus-visible{outline:2px solid white;outline-offset:3px}
+.hero-bottom .scroll{position:absolute;left:50%;transform:translateX(-50%)}
+.scroll{color:#d1d1d1;font-size:13px;gap:14px}
+.scroll svg{height:25px;transition:transform .4s}
+.scroll:hover svg{transform:translateY(5px)}
+.controls{gap:10px}
+.counter{letter-spacing:.02em;gap:13px;margin-right:20px;font-size:13px}
+.counter span:last-child{color:#c1c1c1}
+.track{width:clamp(60px,6.2vw,128px);height:1px;background:#ffffff42}
+.track:before{content:'';display:block;width:100%;height:100%;background:var(--fire);transform-origin:left;transform:scaleX(var(--progress,.2));transition:transform .35s}
+.round,.pin{border:1px solid #ffffff69;color:white;width:clamp(46px,3.55vw,66px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transition:color .3s,background .3s,border-color .3s}
+.round:hover{background:var(--paper);color:#101010;border-color:transparent}
+.prev svg{transform:rotate(180deg)}
+.chapter{gap:0;letter-spacing:.1em}
+.chapter:before{content:attr(data-number);font-size:.95em;letter-spacing:0;border:1px solid currentColor;border-radius:50%;width:2.65em;aspect-ratio:1;display:grid;place-items:center;margin-right:14px}
+.story{background:var(--fire);color:var(--ink)}
+.story figure,.design,.closing{position:relative;overflow:hidden}
+.story figure{aspect-ratio:4/5}
+.story img,.design img,.closing img{position:absolute;inset:0;transform:scale(1.07) translateY(var(--shift,0%))}
+.story-copy,.spec-copy{display:flex;flex-direction:column;justify-content:space-between;padding:5.25vw 3vw 5.25vw var(--gutter)}
+.story h2{font-size:7vw;margin-left:-.055em;line-height:.96}
+.story h2 em{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.065em;font-weight:400;font-size:1.09em}
+.description{font-size:clamp(16px,1.34vw,26px);max-width:23em;letter-spacing:-.028em;line-height:1.46}
+.design{height:min(91svh,65vw);min-height:45vw;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:4.7vw var(--gutter);background:#181818}
+.design img{z-index:-2;object-position:50% 38%}
+.design:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#000c,transparent 58%),linear-gradient(145deg,#0007,transparent 35%)}
+.design h2{font-size:6.25vw;margin-left:-.05em}
+.detail{display:flex;align-items:flex-end;justify-content:space-between}
+.detail p{max-width:23em;font-size:clamp(16px,1.2vw,24px)}
+.pin{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);background:#111a;backdrop-filter:blur(8px);width:46px;box-shadow:0 0 0 7px #ffffff18}
+.pin:before,.pin:after{content:'';position:absolute;width:15px;height:1.5px;background:white}
+.pin:after{transform:rotate(90deg);transition:transform .3s}
+.pin:hover,.pin[aria-pressed=true]{background:var(--fire);border-color:transparent}
+.pin:is(:hover,[aria-pressed=true]):before,.pin:is(:hover,[aria-pressed=true]):after{background:var(--ink)}
+.pin[aria-pressed=true]:after{transform:rotate(0)}
+.specs{background:#f1ece4;color:#151515}
+.specs figure{min-height:50vw}
+.spec-copy{padding:5vw var(--gutter);gap:3.3vw}
+.specs h2{font-size:6.5vw;line-height:1;margin-left:-.055em}
+.specs h2 small{display:block;font:400 clamp(15px,1.1vw,22px)/1.45 Arial,sans-serif;letter-spacing:-.02em;color:#68635e;margin:15px 0 0 .4vw}
+dl{font-size:clamp(15px,1.16vw,23px);letter-spacing:-.025em}
+dl div{display:flex;gap:1em;justify-content:space-between;border-bottom:1px solid #0003;padding:1em 0}
+dt{color:#625e59}dd{text-align:right;font-weight:500}
+.dark{background:var(--ink);color:var(--paper)}
+.dark:hover{background:var(--fire)}
+.closing{aspect-ratio:2.32;background:#080503}
+.finale{display:flex;align-items:center;justify-content:space-between;padding:1.7vw 0 4vw;gap:24px}
+.finale h2{font-size:4.7vw;line-height:1.1;letter-spacing:-.06em}
+.finale .pill{flex-shrink:0}
+.closing img{object-position:center bottom}
+footer{background:#050404;padding:2vw var(--gutter) 3vw}
+.word{display:block;width:100%;height:auto;fill:var(--paper);margin:2vw 0 4vw}
+.credits{font-size:13px;color:#ccc;border-top:1px solid #ffffff35;padding-top:26px}
+.credits a{gap:10px}
+.credits svg{transform:rotate(180deg)}
+.reveal{transition:transform 1s cubic-bezier(.16,1,.3,1),opacity .7s}
+.waiting{opacity:0;transform:translateY(35px)}
+dialog{padding:0;border:0;background:#141414;color:var(--paper)}
+dialog::backdrop{background:#050505bf;backdrop-filter:blur(16px)}
+.close{position:absolute;right:22px;top:22px;width:44px;z-index:2}
+#viewer{width:100%;max-width:none;height:100dvh;max-height:none;background:#090909}
+#viewer img{height:100%;object-fit:contain}
+#viewer .controls{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);padding:10px 12px 10px 24px;border-radius:60px;background:#111b;backdrop-filter:blur(16px)}
+#viewer .close{background:#111c;color:white}
+#order{width:min(440px,92vw);border-radius:20px;overflow:auto;max-height:92dvh}
+#order img{height:min(37svh,320px);object-position:center 55%}
+#order .close{background:#141414;color:white;width:44px;top:14px;right:14px}
+.order-copy{padding:28px;display:grid;gap:18px}
+.order-copy h2{font-size:44px}
+.order-copy p{color:#bbb;font-size:15px}
+.order-copy .pill{width:100%}
+@media (min-width:761px) and (max-aspect-ratio:5/4){
+ .hero{height:min(100svh,97vw)}
+ .shot{height:55vw;left:73%}
+ h1{font-size:10.2vw}
+ .hero-copy{margin-left:0}
+ .hero-copy .micro{font-size:12px;gap:10px}
+ .hero-bottom .scroll{display:none}
+ .detail p{width:40%}
+ .design{height:70vw}
+}
+@media(max-width:1000px){.hero-bottom .scroll{display:none}nav{gap:18px;font-size:13px}.brand{gap:7px}.spec-copy{padding:4vw}.story-copy{padding-right:4vw}.pill{gap:1.2em}.action{gap:18px}}
+@media(max-width:760px){
+ :root{--gutter:6vw}
+ nav{display:none}
+ .hero{height:100svh;min-height:max(715px,132vw);max-height:1100px;grid-template-rows:auto 1fr auto auto}
+ header{height:72px}
+ .header-actions{gap:10px}
+ .menu{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+ .menu svg{width:23px;height:23px}
+ .previews{gap:10px}
+ .preview{width:clamp(44px,11.8vw,66px);height:clamp(44px,11.5vw,58px);border-radius:7px}
+ .hero-bottom .counter{display:none}
+ .hero-bottom .controls{gap:8px}
+ .hero-bottom .round{width:44px}
+ .hero-bottom .scroll{display:none}
+ .brand{font-size:16px;gap:9px}
+ .gallery{font-size:13px;gap:9px}
+ .gallery svg{width:15px}
+ .scenery{position:relative;grid-row:2;inset:auto;margin:0 calc(-1 * var(--gutter));min-height:0;mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
+ .shot{height:min(100%,98vw);top:50%;left:50%;transform:translate(-68%,-50%);mask-image:linear-gradient(transparent,black 4%,black 92%,transparent)}
+ .scenery[data-view]:not([data-view='1']) .shot{left:50%;top:50%;height:100%;width:100%;transform:translate(-50%,-50%);mask-image:none}
+ .scenery[data-view='5'] .shot{object-position:center 85%}
+ .scenery[data-view='1']{background:radial-gradient(ellipse at 37% 21%,#24272d,#090a0d 55%)}
+ .scenery[data-view='1'] .shot{height:min(96%,98vw);mask-image:linear-gradient(transparent,black 4%,black 92%,transparent),linear-gradient(to left,transparent,black 8%)}
+ .scenery[data-view]:after{background:linear-gradient(#08090b55,transparent 12%,transparent 80%,#08090b77)}
+ .parallax{--shift:0%!important}
+ .hero-copy{margin:14px 0 0;width:100%;position:relative}
+ .hero-copy .micro{font-size:11px;gap:10px}
+ .wave{width:34px;height:19px}
+ h1{font-size:min(21vw,116px);margin:.1em 0 .13em -.055em;line-height:1}
+ .lead{font-size:16px;margin-bottom:20px;line-height:1.4}
+ .hero-bottom{padding:clamp(24px,3.8svh,42px) 0 max(26px,env(safe-area-inset-bottom))}
+ .scroll span{display:none}
+ .controls{gap:9px}
+ .round{width:44px}
+ .counter{gap:11px;margin-right:12px;font-size:12px}
+ .track{width:62px}
+ .action{gap:22px}
+ .pill{font-size:15px;height:50px;gap:25px;padding:0 22px}
+ .split{grid-template-columns:100%}
+ .story-copy,.spec-copy{padding:10vw var(--gutter) 13vw;gap:10vw}
+ .chapter{font-size:12px}
+ .story h2{font-size:14.5vw}
+ .description{font-size:17px;max-width:25em}
+ .design{height:clamp(620px,95svh,810px);padding:10vw var(--gutter) 13vw}
+ .design img{object-position:57% center;height:76%;mask-image:linear-gradient(black 63%,transparent)}
+ .detail{display:grid;gap:20px}
+ .detail h2,.specs h2{font-size:12.4vw;line-height:1}
+ .pin{width:44px;left:var(--mobile-x);top:var(--mobile-y)}
+ .specs figure{aspect-ratio:1}
+ .spec-copy{gap:32px}
+ .closing{aspect-ratio:1.04}
+ .closing img{object-position:50% 85%}
+ footer{padding-block:26px 32px}
+ .finale{flex-direction:column;align-items:flex-start;padding:0 0 48px}
+ .finale h2{font-size:10vw}
+ .credits{font-size:12px;padding-top:20px;flex-wrap:wrap;gap:8px}
+ .credits span{order:1;flex-basis:100%}
+ .word{margin:6px 0 28px}
+}
+@media(max-width:510px){.hero-bottom .controls{display:none}.previews{width:100%;justify-content:space-between}.preview{width:15vw;height:clamp(44px,12vw,60px)}}
+@media(max-width:370px){.hero{min-height:640px}.pill{padding:0 18px;gap:14px}.action{font-size:16px;gap:16px}.order-copy{padding:20px}}
+@media(prefers-reduced-motion:reduce){.parallax{--shift:0%!important}.waiting{opacity:1;transform:none}*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="arrow" d="M3 12h18m-8-8 8 8-8 8"/>
+<path id="diagonal" d="M5 19 19 5M6 5h13v13"/>
+<path id="down" d="M12 1v21m-8-8 8 8 8-8"/>
+<path id="cross" d="m5 5 14 14m0-14L5 19"/>
+</defs></svg>
+<a href="#sound" class="skip">К описанию</a>
+<div id="progress" aria-hidden="true"></div>
+<main>
+<section class="hero" id="top" aria-label="Aether 01">
+  <div class="scenery" data-view="1">
+    <img class="backdrop" src="studio.webp" alt="">
+    <img class="shot" src="studio.webp" fetchpriority="high" alt="Серебристые наушники Aether 01 с чёрными амбушюрами">
+  </div>
+  <header class="flex between">
+    <a class="brand" href="#top" aria-label="Aether, в начало"><svg class="mark" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 28 13.5 2h6L6 28zm10 0L23.5 2h6L16 28zm10 0 10.1-19.5 3.1 6L26 28zm10 0 5.1-9.7L40 28z"/></svg>AETHER</a>
+    <nav aria-label="О модели"><a href="#sound">Звучание</a><a href="#design">Дизайн</a><a href="#specs">Характеристики</a></nav>
+    <div class="header-actions flex">
+    <button class="gallery flex" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h7v7H1zm11 0h7v7h-7zM1 12h7v7H1zm11 0h7v7h-7z"/></svg>Галерея</button>
+    <button class="menu" aria-label="Разделы сайта" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+    </div>
+  </header>
+  <div class="hero-copy">
+    <p class="micro"><span class="wave" aria-hidden="true"></span>Беспроводные наушники</p>
+    <h1>Aether <span class="model">01</span></h1>
+    <p class="lead">Адаптивное шумоподавление.<br>До 60 часов на одном заряде.</p>
+    <div class="action flex"><button class="pill" data-order aria-haspopup="dialog">Предзаказ<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#diagonal"/></svg></button><span>39 990 ₽</span></div>
+  </div>
+  <div class="hero-bottom flex between">
+    <div class="previews" role="group" aria-label="Выбрать фотографию"></div>
+    <a href="#sound" class="scroll flex" aria-label="Листайте вниз"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg><span>Листайте вниз</span></a>
+    <div class="controls">
+      <div class="counter" aria-hidden="true"><span class="current">01</span><div class="track"></div><span>05</span></div>
+      <button class="round prev" aria-label="Предыдущее фото"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="round next" aria-label="Следующее фото"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+<section class="split story" id="sound">
+  <div class="story-copy">
+    <p class="chapter" data-number="01">Звучание</p>
+    <h2 class="reveal">Слышать<br>только<br><em>музыку.</em></h2>
+    <p class="description reveal">Шумоподавление приглушает гул города. В знакомой песне снова слышно, как пальцы скользят по струнам.</p>
+  </div>
+  <figure><img class="photo parallax" loading="lazy" src="portrait.webp" alt="Мужчина с закрытыми глазами слушает музыку в Aether 01"></figure>
+</section>
+<section class="design" id="design">
+  <img class="photo parallax" loading="lazy" src="dial.webp" alt="Крупный план колёсика громкости и амбушюры">
+  <p class="chapter" data-number="02">Дизайн</p>
+  <button class="pin" style="--x:63%;--y:24%;--mobile-x:70%;--mobile-y:18%" aria-label="Колёсико громкости" aria-pressed="true"></button>
+  <button class="pin" style="--x:24%;--y:29%;--mobile-x:14%;--mobile-y:21%" aria-label="Амбушюры" aria-pressed="false"></button>
+  <button class="pin" style="--x:76%;--y:56%;--mobile-x:80%;--mobile-y:45%" aria-label="Корпус" aria-pressed="false"></button>
+  <div class="detail reveal" aria-live="polite"><h2>Всё под рукой.</h2><p class="description">Рельефное колёсико легко найти на ощупь. Поверните, чтобы изменить громкость. Нажмите, чтобы поставить трек на паузу.</p></div>
+</section>
+<section class="specs split" id="specs">
+  <figure><img class="photo" loading="lazy" src="titanium.webp" alt="Aether 01 в цвете натурального титана при дневном свете"></figure>
+  <div class="spec-copy">
+    <p class="chapter" data-number="03">Характеристики</p>
+    <h2 class="reveal">Aether 01<small>Натуральный титан</small></h2>
+    <dl class="reveal">
+      <div><dt>Излучатели</dt><dd>40 мм</dd></div>
+      <div><dt>Шумоподавление</dt><dd>Адаптивное</dd></div>
+      <div><dt>Время работы</dt><dd>До 60 часов</dd></div>
+      <div><dt>Подключение</dt><dd>Bluetooth 5.3, USB-C</dd></div>
+      <div><dt>Вес</dt><dd>286 г</dd></div>
+    </dl>
+    <div class="action flex"><button class="pill dark" data-order aria-haspopup="dialog">Предзаказ<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#diagonal"/></svg></button><span>39 990 ₽</span></div>
+  </div>
+</section>
+<figure class="closing"><img class="photo parallax" loading="lazy" src="stone.webp" alt="Наушники на вулканическом камне в оранжевом свете"></figure>
+</main>
+<footer>
+  <div class="finale reveal"><h2>Ваши Aether 01</h2><button class="pill" data-order aria-haspopup="dialog">Предзаказ · 39 990 ₽<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#diagonal"/></svg></button></div>
+  <svg class="word" viewBox="0 0 1000 152" role="img" aria-label="Aether"><text x="-6" y="149" font-family="Arial, sans-serif" font-size="201" font-weight="500" textLength="1010" lengthAdjust="spacingAndGlyphs" letter-spacing="-10">AETHER</text></svg>
+  <div class="credits flex between"><a class="text-link" href="../#landings">← В портфолио</a><span>© Aether 2026</span><a class="flex text-link" href="#top">Наверх <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg></a></div>
+</footer>
+<dialog id="menu" aria-label="Разделы сайта"><button class="round close" aria-label="Закрыть меню"><svg class="icon" viewBox="0 0 24 24"><use href="#cross"/></svg></button><p class="micro">Aether 01</p></dialog>
+<dialog id="viewer" aria-label="Галерея Aether 01"><span role="status" style="position:absolute;clip-path:inset(50%)"></span><button class="round close" aria-label="Закрыть галерею"><svg class="icon" viewBox="0 0 24 24"><use href="#cross"/></svg></button><img alt=""></dialog>
+<dialog id="order" aria-labelledby="order-title">
+  <button class="round close" aria-label="Закрыть"><svg class="icon" viewBox="0 0 24 24"><use href="#cross"/></svg></button>
+  <img loading="lazy" src="titanium.webp" alt="">
+  <div class="order-copy"><h2 id="order-title">Aether 01</h2><div class="flex between">Натуральный титан <strong>39 990 ₽</strong></div><p>Демонстрационный предзаказ. Данные не отправляются, оплата не требуется.</p><button class="pill">Подтвердить демозаказ</button></div>
+</dialog>
+<script>
+const $ = query => document.querySelector(query)
+const all = query => [...document.querySelectorAll(query)]
+const motion = matchMedia('(prefers-reduced-motion: no-preference)')
+const wave = $('.wave')
+for(const [i,h] of [15,39,62,36,82,100,54,30,65,41,20].entries()){
+  const bar = document.createElement('i')
+  bar.style.height = h+'%'
+  bar.style.animationDelay = -i*.19+'s'
+  wave.append(bar)
+}
+const menu = $('#menu')
+$('.menu').onclick=()=>menu.showModal()
+for(const link of all('nav a')){
+  const item = link.cloneNode(true)
+  item.onclick=()=>menu.close()
+  menu.append(item)
+}
+const viewer = $('#viewer')
+const photos = [$('.shot'),...all('.photo')].map(img=>({src:img.src,alt:img.alt}))
+viewer.append($('.controls').cloneNode(true))
+const previews = photos.map(({src,alt},i)=>{
+  const button = document.createElement('button')
+  button.className = 'preview'
+  button.setAttribute('aria-label',`${i+1} из ${photos.length}. ${alt}`)
+  button.setAttribute('aria-pressed',i===0)
+  const photo = new Image()
+  photo.alt = ''
+  photo.fetchPriority = 'low'
+  photo.src = src
+  button.append(photo)
+  button.onclick = ()=>showPhoto(i)
+  $('.previews').append(button)
+  return button
+})
+let index = 0
+function showPhoto(n){
+  index = (n+photos.length)%photos.length
+  const src = photos[index].src
+  $('#viewer [role=status]').textContent = `${index+1} из ${photos.length}. ${photos[index].alt}`
+  for(const image of all('.shot,.backdrop,#viewer img')){
+    image.src = src
+    if(!image.classList.contains('backdrop')) image.alt = photos[index].alt
+  }
+  $('.scenery').dataset.view = index+1
+  all('.current').forEach(el=>el.textContent=String(index+1).padStart(2,'0'))
+  previews.forEach((button,i)=>button.setAttribute('aria-pressed',index===i))
+  document.body.style.setProperty('--progress',(index+1)/photos.length)
+  const frame = viewer.open?$('#viewer img'):$('.scenery')
+  frame.getAnimations().forEach(animation=>animation.cancel())
+  if(motion.matches)frame.animate([{opacity:.42},{opacity:1}],{duration:320,easing:'ease-out'})
+}
+all('.next').forEach(b=>b.onclick=()=>showPhoto(index+1))
+all('.prev').forEach(b=>b.onclick=()=>showPhoto(index-1))
+$('.gallery').onclick=()=>{viewer.showModal();showPhoto(index)}
+viewer.onkeydown=e=>{
+  if(e.key==='ArrowLeft')showPhoto(index-1)
+  if(e.key==='ArrowRight')showPhoto(index+1)
+}
+for(const target of [$('.scenery'),$('#viewer img')]){
+  let start
+  target.ontouchstart=e=>start=e.touches[0]
+  target.ontouchend=e=>{
+    const dx=e.changedTouches[0].clientX-start.clientX
+    if(Math.abs(dx)>50 && Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-start.clientY)) showPhoto(index-Math.sign(dx))
+  }
+}
+all('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close())
+const order = $('#order')
+const confirmOrder = $('#order .pill')
+all('[data-order]').forEach(b=>b.onclick=()=>{
+  $('#order-title').textContent='Aether 01'
+  confirmOrder.textContent='Подтвердить демозаказ'
+  order.showModal()
+})
+confirmOrder.onclick=()=>{
+  if(confirmOrder.textContent==='Закрыть')return order.close()
+  $('#order-title').textContent='Готово'
+  confirmOrder.textContent='Закрыть'
+}
+const details = [[$('.detail h2').textContent,$('.detail p').textContent],['Мягкая посадка.','Амбушюры с эффектом памяти повторяют форму головы и равномерно распределяют давление.'],['Матовый металл.','Тонкая шлифовка сохраняет текстуру алюминия. На изгибе чашки свет меняется с каждым поворотом головы.']]
+all('.pin').forEach((pin,i)=>pin.onclick=()=>{
+  all('.pin').forEach(b=>b.setAttribute('aria-pressed',b===pin))
+  $('.detail h2').textContent=details[i][0]
+  $('.detail p').textContent=details[i][1]
+})
+if(motion.matches){
+  const reveal = new IntersectionObserver(entries=>{
+    for(const entry of entries) if(entry.isIntersecting){entry.target.classList.remove('waiting');reveal.unobserve(entry.target)}
+  })
+  all('.reveal').forEach(el=>{el.classList.add('waiting');reveal.observe(el)})
+}
+const photosToMove = all('.parallax')
+const progress = $('#progress')
+let pending = false
+function paint(){
+  pending = false
+  const total = document.documentElement.scrollHeight-innerHeight
+  const shifts = motion.matches && innerWidth>760 ? photosToMove.map(img=>{
+    const {top,height}=img.parentElement.getBoundingClientRect()
+    return top<innerHeight && top+height>0 ? 3*(1-2*(top+height)/(innerHeight+height)) : null
+  }) : []
+  progress.style.transform=`scaleX(${Math.min(1,Math.max(0,scrollY/total))})`
+  shifts.forEach((shift,i)=>{if(shift!==null)photosToMove[i].style.setProperty('--shift',shift+'%')})
+}
+function schedule(){
+  if(!pending)requestAnimationFrame(paint)
+  pending = true
+}
+addEventListener('scroll',schedule,{passive:true})
+addEventListener('resize',schedule)
+paint()
+</script>
+</body>
+</html>
