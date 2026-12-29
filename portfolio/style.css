@@ -46,7 +46,7 @@ sup { vertical-align: top; display: inline-block; margin: .4em 0 0 .65em; color:
 .sites svg { grid-area: 2 / 2 / 4; width: 42px; height: 42px; padding: 9px; border-radius: 50%; border: 1px solid #d5d4d0; transform: rotate(-45deg); align-self: center; transition: background .2s, color .2s, border-color .2s }
 .sites a:is(:hover, :focus-visible) svg { background: var(--ink); border-color: var(--ink); color: white }
 .bot-heading { justify-content: space-between; gap: 20px 30px; flex-wrap: wrap }
-.bot-heading nav { flex-wrap: wrap; row-gap: 12px }
+.bot-heading nav { flex-wrap: wrap; font-size: 14px; gap: 12px clamp(14px, 1.23vw, 18px) }
 article {
   --tint: #e4dfff;
   --accent: #6a50d3;
@@ -63,6 +63,9 @@ article {
 #NeuroMaster { --tint: #ffe2d6; --art: #f2ad98; --accent: #ad4629 }
 #sheet2docxBot { --tint: #dfedce; --art: #a4c687; --accent: #426d25 }
 #CryptoLearnBot { --tint: #dce8ff; --art: #9dbcf2; --accent: #345fab }
+#WBBot { --tint: #f9ddec; --art: #e6a3c4; --accent: #a22e65 }
+#PortraitBot { --tint: #ffebbf; --art: #e4b45c; --accent: #946114 }
+#MyVacancyBot { --tint: #d3eee3; --art: #88c8b7; --accent: #126659 }
 .intro { grid-area: intro; align-self: end }
 .category { font: 600 12px/1.4 var(--mono); letter-spacing: .075em; text-transform: uppercase; color: var(--accent); gap: 12px }
 .category span { width: 34px; height: 1px; background: currentColor }
@@ -112,7 +115,7 @@ dialog button:hover { color: var(--ink); background: white }
 @media (max-width: 1060px) {
   .sites img { margin-bottom: 14px; border-radius: 15px }
   .sites svg { width: 36px; height: 36px; padding: 7px }
-  .bot-heading nav { font-size: 14px; gap: 10px 20px }
+  .bot-heading nav { gap: 10px 18px }
   .intro h3 { font-size: 5.7vw }
   .shot { padding-inline: 5% }
   .steps { margin-block: 25px 20px }
@@ -120,6 +123,9 @@ dialog button:hover { color: var(--ink); background: white }
   .tech { gap: 7px; font-size: 12px }
   figcaption { left: 19px; right: 16px; bottom: 17px }
   .count { font-size: 13px }
+}
+@media (min-width: 521px) and (max-width: 880px) {
+  .bot-heading nav { display: grid; grid-template-columns: repeat(4, max-content); column-gap: clamp(18px, 5vw, 44px) }
 }
 @media (max-width: 880px) {
   article { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); column-gap: 30px }

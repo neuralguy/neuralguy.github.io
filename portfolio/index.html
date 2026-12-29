@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Лендинги и Telegram-боты · Портфолио Евгения</title>
-  <meta name="description" content="Три интерактивных лендинга и пять проектов для Telegram. Откройте сайты, посмотрите диалоги с ботами и экраны мини-приложений.">
+  <meta name="description" content="Три интерактивных лендинга и восемь проектов для Telegram. Примеры диалогов с ботами, экраны мини-приложений, графики и документы.">
   <meta name="theme-color" content="#fcfbf8">
   <link rel="canonical" href="https://neuralguy.github.io/portfolio/">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://neuralguy.github.io/portfolio/">
   <meta property="og:title" content="Лендинги и Telegram-боты · Портфолио Евгения">
-  <meta property="og:description" content="Сайты для фрирайд-тура, наушников и архитектурного бюро. Боты и мини-приложения для работы с голосом, изображениями, документами и данными.">
+  <meta property="og:description" content="Сайты для фрирайд-тура, наушников и архитектурного бюро. Восемь Telegram-ботов — от расшифровки голосовых до бронирования поставок на Wildberries.">
   <meta property="og:image" content="https://neuralguy.github.io/portfolio/covers/portfolio.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,6 +43,13 @@
     <symbol id="candles" viewBox="0 0 24 24"><path d="M7 6V3m0 13v5m10-11V3m0 15v3"/><rect x="4" y="6" width="6" height="10" rx="1"/><rect x="14" y="10" width="6" height="8" rx="1"/></symbol>
     <symbol id="book" viewBox="0 0 24 24"><path d="M2 4q6-2 10 1 4-3 10-1v15q-6-2-10 1-4-3-10-1ZM12 5v15"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5v4"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-6m6 6V3m6 14V7"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="palette" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20c1.9 0 2.8-1.6 1.8-3.1-1.2-1.9-.3-3.9 2.2-3.9h2a4 4 0 0 0 4-4c0-5-4.6-9-10-9Z"/><circle cx="7" cy="11" r=".8"/><circle cx="11" cy="7" r=".8"/><circle cx="16" cy="9" r=".8"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M3 14v4a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-4"/></symbol>
+    <symbol id="pencil" viewBox="0 0 24 24"><path d="m3 21 5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L4 16zM14 6l4 4"/></symbol>
+    <symbol id="pie" viewBox="0 0 24 24"><path d="M10 3a9 9 0 1 0 11 11H10zM14 2v8h8a9 9 0 0 0-8-8Z"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
     <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
     <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
@@ -82,13 +89,16 @@
     </section>
     <section id="bots" aria-labelledby="bots-title">
       <div class="bot-heading">
-        <h2 id="bots-title">Telegram-боты<sup>05</sup></h2>
+        <h2 id="bots-title">Telegram-боты<sup>08</sup></h2>
         <nav aria-label="Telegram-боты">
           <a href="#TranscribeBot">Голос в текст</a>
           <a href="#AviasalesBot">Авиабилеты</a>
           <a href="#NeuroMaster">NeuroMaster</a>
           <a href="#sheet2docxBot">Excel и Word</a>
           <a href="#CryptoLearnBot">Barakat AI</a>
+          <a href="#WBBot">Поставки WB</a>
+          <a href="#PortraitBot">PortraitBot</a>
+          <a href="#MyVacancyBot">Учёт заказов</a>
         </nav>
       </div>
     <article id="TranscribeBot" aria-labelledby="voice-title">
@@ -206,9 +216,82 @@
         <a class="shot" href="bots/CryptoLearnBot/01-terminal.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/CryptoLearnBot/01-terminal.webp" width="1640" height="1640" alt="Barakat AI: учебный терминал EUR/USD с открытой виртуальной сделкой"><svg><use href="#expand"/></svg></a>
       </figure>
     </article>
+    <article id="WBBot" aria-labelledby="supplies-title">
+      <header class="intro">
+        <p class="category">06 <span></span> Wildberries</p>
+        <h3 id="supplies-title">Поставки WB<span>.</span></h3>
+        <p class="description">Продавец выбирает склад, даты и коэффициент приёмки. Бот следит за свободными местами, бронирует подходящее время и сообщает результат в Telegram.</p>
+      </header>
+      <div class="steps" aria-label="Экраны кабинета продавца на тестовых данных">
+        <a href="bots/WBBot/01-bookings.webp" aria-current="step"><svg><use href="#box"/></svg><span><b>Заявки на поставку</b><small>Поставку коробов в Электросталь уже подтвердили. Заявка в Коледино ещё в обработке, а в Казань — в очереди.</small></span></a>
+        <a href="bots/WBBot/02-stats.webp"><svg><use href="#bars"/></svg><span><b>Статистика по складам</b><small>Из 12 тестовых заявок 9 завершились бронированием. На Электросталь и Коледино пришлось по три брони.</small></span></a>
+        <a href="bots/WBBot/03-payments.webp"><svg><use href="#card"/></svg><span><b>История платежей</b><small>Продавец отменил оплату одного бронирования, а на следующий день купил пакет на десять. Обе операции остались в истории.</small></span></a>
+        <a href="bots/WBBot/04-plans.webp"><svg><use href="#ticket"/></svg><span><b>Выбор тарифа</b><small>Для разовой поставки можно купить одно бронирование. Для регулярных отправок есть пакеты и безлимитная подписка на месяц.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> FastAPI <i></i> Vue</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="crates" width="107.4" height="186" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+              <path d="M0 0v124l53.7 31 53.7-31V0M0 62l53.7-31 53.7 31-53.7 31L0 62M53.7 0v31m0 62v93M0 186l53.7-31 53.7 31"/>
+            </pattern>
+          </defs>
+          <rect width="640" height="640" fill="url(#crates)"/>
+        </svg>
+        <a class="shot" href="bots/WBBot/01-bookings.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/WBBot/01-bookings.webp" width="1036" height="1462" alt="Кабинет продавца: даты, склады и статусы четырёх заявок на поставку Wildberries"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="PortraitBot" aria-labelledby="portrait-title">
+      <header class="intro">
+        <p class="category">07 <span></span> Стилизация фотографий</p>
+        <h3 id="portrait-title">PortraitBot<span>.</span></h3>
+        <p class="description">Пользователь выбирает стиль по образцу, загружает фотографию и уточняет, что изменить, а что оставить как есть. Мини-приложение показывает стоимость портрета до запуска генерации.</p>
+      </header>
+      <div class="steps" aria-label="Экраны PortraitBot с демонстрационным каталогом">
+        <a href="bots/PortraitBot/01-styles.webp" aria-current="step"><svg><use href="#palette"/></svg><span><b>Каталог стилей</b><small>В тестовом каталоге собраны картины из Метрополитен-музея. Рядом с автопортретом Ван Гога — «Танцевальный класс» Дега.</small></span></a>
+        <a href="bots/PortraitBot/02-detail.webp"><svg><use href="#image"/></svg><span><b>Образец крупным планом</b><small>В карточке стиля — автопортрет Ван Гога и описание характерных мазков и оттенков. Кнопка под картиной открывает загрузку фото.</small></span></a>
+        <a href="bots/PortraitBot/03-upload.webp"><svg><use href="#upload"/></svg><span><b>Загрузка фотографии</b><small>Приложение принимает JPEG, PNG и WebP до 20 МБ. Выбранный стиль остаётся на виду, его можно сменить до отправки.</small></span></a>
+        <a href="bots/PortraitBot/04-brief.webp"><svg><use href="#pencil"/></svg><span><b>Пожелания к портрету</b><small>Для портрета кошки пользователь попросил сохранить цвет глаз и полоски на лбу, а на фоне нарисовать звёздное небо.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> FastAPI <i></i> React <i></i> TypeScript</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><path id="brush" d="M-225 670Q-98 695-30 590C106 380-20 174 229 95S548 204 676 2L840-110"/></defs>
+          <g id="strokes" transform="rotate(-25 320 320)">
+            <use href="#brush" y="-120"/><use href="#brush" y="-100"/><use href="#brush" y="-80"/><use href="#brush" y="-60"/><use href="#brush" y="-40"/><use href="#brush" y="-20"/><use href="#brush"/>
+            <use href="#brush" y="20"/><use href="#brush" y="40"/><use href="#brush" y="60"/><use href="#brush" y="80"/><use href="#brush" y="100"/><use href="#brush" y="120"/>
+          </g>
+          <use href="#strokes" transform="rotate(180 320 320)"/>
+        </svg>
+        <a class="shot" href="bots/PortraitBot/01-styles.webp" aria-label="Увеличить скриншот"><img loading="lazy" src="bots/PortraitBot/01-styles.webp" width="832" height="1332" alt="PortraitBot: выбор стиля по примерам живописи в мини-приложении"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
+    <article id="MyVacancyBot" aria-labelledby="orders-title">
+      <header class="intro">
+        <p class="category">08 <span></span> Аналитика для фрилансера</p>
+        <h3 id="orders-title">Учёт заказов<span>.</span></h3>
+        <p class="description">Фрилансер записывает в Telegram задачу и сумму, а по ходу работы меняет статус заказа. Бот строит графики и выгружает список заказов в PDF или CSV.</p>
+      </header>
+      <div class="steps" aria-label="Графики и PDF-отчёт по тестовым заказам студии">
+        <a href="bots/MyVacancyBot/02-status.webp" aria-current="step"><svg><use href="#pie"/></svg><span><b>Статусы заказов</b><small>Из 32 заказов студия завершила 24. Ещё пять в работе, три отменены. На диаграмме видны и количество, и доля каждой группы.</small></span></a>
+        <a href="bots/MyVacancyBot/01-months.webp"><svg><use href="#bars"/></svg><span><b>Заказы по месяцам</b><small>В январе студия получила три заказа, в июне — восемь. График учитывает все заказы, включая те, что ещё в работе.</small></span></a>
+        <a href="bots/MyVacancyBot/03-amounts.webp"><svg><use href="#chart"/></svg><span><b>Суммы по дням недели</b><small>За полгода по четвергам студия приняла заказов на 96 700 ₽. Это больше, чем в любой другой день недели.</small></span></a>
+        <a href="bots/MyVacancyBot/04-report.webp"><svg><use href="#document"/></svg><span><b>Отчёт в PDF</b><small>На первой странице бот отдельно указал сумму завершённых заказов — 284 300 ₽. Ниже идут задачи, цены и даты по каждому заказу.</small></span></a>
+      </div>
+      <p class="tech">Python <i></i> aiogram <i></i> Matplotlib <i></i> ReportLab</p>
+      <figure>
+        <svg class="art" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g transform="translate(320 320)">
+            <circle r="180"/><circle r="206"/><circle r="232"/><circle r="258"/><circle r="284"/><circle r="310"/><circle r="336"/><circle r="362"/><circle r="388"/><circle r="414"/><circle r="440"/>
+            <path d="M-440 0H440M0-440v880M-310-310l620 620M-310 310l620-620"/>
+          </g>
+        </svg>
+        <a class="shot" href="bots/MyVacancyBot/02-status.webp" aria-label="Увеличить диаграмму"><img loading="lazy" src="bots/MyVacancyBot/02-status.webp" width="942" height="727" alt="Диаграмма по 32 заказам: 24 завершены, 5 активны и 3 отменены"><svg><use href="#expand"/></svg></a>
+      </figure>
+    </article>
     </section>
   </main>
-  <footer class="bottom wrap"><span>Диалоги сняты в Telegram Desktop. Мини-приложения и документы показаны на тестовых данных.</span><a href="#">Наверх ↑</a><a href="https://t.me/neuralguy" target="_blank" rel="noopener">@neuralguy <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  <footer class="bottom wrap"><span>Диалоги сняты в Telegram Desktop. В мини-приложениях, графиках и документах — тестовые данные.</span><a href="#">Наверх ↑</a><a href="https://t.me/neuralguy" target="_blank" rel="noopener">@neuralguy <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
   <template id="controls">
     <figcaption>
       <span class="count" aria-live="polite"></span>
